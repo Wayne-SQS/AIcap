@@ -69,6 +69,7 @@ if ($map['JWT_EXPIRE_MINUTES']) { $env:JWT_EXPIRE_MINUTES = $map['JWT_EXPIRE_MIN
 # --- GitHub 活动同步 ---
 $env:GITHUB_ENABLED      = 'true'
 $env:GITHUB_REPO         = 'Wayne-SQS/AIcap'
+$env:GITHUB_PROJECT_ID   = 'P001'
 $env:GITHUB_TOKEN        = $tok
 # 键可以是 GitHub 登录名 / 提交者邮箱 / 提交者姓名任一:
 # 未关联账号的提交者拿不到登录名(如 mcc@mcc.mcc → author=null),只能靠姓名键归属
